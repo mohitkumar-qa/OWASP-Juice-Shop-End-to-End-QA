@@ -1,0 +1,41 @@
+
+# Maven build output
+target/
+
+# Java compiled files
+*.class
+
+# Logs
+*.log
+
+# Test execution output
+test-output/
+
+# Allure generated output
+allure-results/
+allure-report/
+
+# IDE files
+.idea/
+.settings/
+.project
+.classpath
+*.iml
+
+# VS Code
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Private test data
+test-data/private/
+
+# Windows generated files
+Thumbs.db
+Desktop.ini
+
+# macOS generated files
+.DS_Store
